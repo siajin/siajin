@@ -2,7 +2,7 @@
 
 직관은 모델과 데이터에 대한 깊은 이해에서 나온다고 생각하고, 그 직관을 바탕으로 창의적인 문제 해결에 도전하는 연구자가 되고 싶습니다.
 
-[AI 연구 포트폴리오 · 이상 탐지·음성](https://siajin-ai-research.siajin12.chatgpt.site/) · [LLM 포트폴리오](https://siajin-webtoon-ai.workspace-170469.chatgpt.site/)
+[포트폴리오](https://siajin-ai-research.siajin12.chatgpt.site/)
 
 | 프로젝트 | 제가 살펴본 문제와 결과 |
 | --- | --- |
